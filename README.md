@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Priyanka Surbhi 👋
+Aspiring **Data Analyst** | Python | SQL | Power BI | Tableau | Excel | Data Visualization | AI & ML | Generative AI
 
-<!--
-**prnk84/prnk84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 I build dashboards, clean & analyze data, and tell stories through visuals.
 
-Here are some ideas to get you started:
+🔧 Skills:
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn  
+- **BI Tools:** Power BI, Tableau  
+- **Databases:** SQL, MySQL  
+- **Other:** Excel, Data Cleaning, EDA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Certifications:
+- AWS Cloud Practitioner & Data Analytics
+- IBM Data Science Methodology
+- Infosys Python Data Analytics
+- Deloitte Australia – Data Analytics Job Simulation
+- Cisco Cybersecurity Essentials
+
+💼 Internships:
+- **Data Analyst Intern** – Q-Spiders, Noida  
+  Built interactive Power BI dashboards and performed data cleaning & visualization  
+
+- **AI-ML Virtual Intern** – EduSkill  
+  Applied EDA and ML workflows using Python  
+
+- **Generative AI Virtual Intern** – Skillible  
+  Used prompt engineering for analytics and business cases  
+
+- **Cybersecurity Virtual Intern** – Cisco 
+
+🚀 Projects:
+- Hospital ER Dashboard  
+- IPL Data Analysis  
+- CRM Analytics Dashboard  
+*More coming soon…*
+
+📫 Let’s connect:  
+LinkedIn: https://www.linkedin.com/in/priyanka-surbhi  
