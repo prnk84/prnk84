@@ -1,5 +1,5 @@
-# Hi, I'm Priyanka Surbhi 👋
-Aspiring **Data Analyst** | Python | SQL | Power BI | Tableau | Excel | Data Visualization | AI & ML | Generative AI
+# Hi, I'm Priyanka Surbhi.
+**Data Analyst** | Python | SQL | Power BI | Tableau | Excel | Data Visualization | AI & ML | Generative AI
 
 📊 I build dashboards, clean & analyze data, and tell stories through visuals.
 
