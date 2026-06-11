@@ -7,7 +7,7 @@
 - **Python:** Pandas, NumPy, Matplotlib, Seaborn  
 - **BI Tools:** Power BI, Tableau  
 - **Databases:** SQL, MySQL  
-- **Other:** Excel, Data Cleaning, EDA
+- **Other:** Excel, Data Cleaning, EDA, Business Intelligence
 
 🎓 Certifications:
 - AWS Cloud Practitioner & Data Analytics
@@ -17,7 +17,7 @@
 - Cisco Cybersecurity Essentials
 
 💼 Internships:
-- **Data Analyst Intern** – Q-Spiders, Noida  
+- **Data Analyst Training** – Q-Spiders, Noida  
   Built interactive Power BI dashboards and performed data cleaning & visualization  
 
 - **AI-ML Virtual Intern** – EduSkill  
